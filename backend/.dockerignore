@@ -1,0 +1,12 @@
+@'
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.log
+'@ | Set-Content backend\.dockerignore -Encoding utf8
+
+docker build -t shahdbadran/devops-backend:1.0 .\backend
+docker image ls shahdbadran/devops-backend
+git status
